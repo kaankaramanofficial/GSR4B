@@ -26,8 +26,7 @@ it means a lot to us !**
 
 
 ## Citing our work
-If your work uses all or part of the present code, please include the following 
-citation:
+If your work uses all or part of the present code, please include the following citation:
 
 ```
 @article{karaman2025gsr4b,
@@ -50,3 +49,7 @@ Before starting the experiments, please make sure to download the dataset and pr
 - Update the data root path in the configuration file (`/codes/configs.json`).
 - Update the data root path in the dataset script (`/codes/source/biomassters.py`).
 - Run the notebook `/codes/notebooks/prepare_dataset.ipynb`.
+
+## Models
+The models are implemented in `/codes/source/models/` directory. The folder `/codes/source/external/` contains the implementations of the external methods used for comparison. 
+Please refer them with their respective papers for more details.
