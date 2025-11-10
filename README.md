@@ -42,3 +42,11 @@ You can find our [paper 📄](https://arxiv.org/abs/2504.01722) on arxiv.
 
 Also, **if you ❤️ or simply use this project, don't forget to give the 
 repository a ⭐, it means a lot to us !**
+
+## Instructions for the Experiments
+
+Before starting the experiments, please make sure to download the dataset and prepare it properly:
+- Download the dataset from [here](https://huggingface.co/datasets/nascetti-a/BioMassters).
+- Update the data root path in the configuration file (`/codes/configs.json`).
+- Update the data root path in the dataset script (`/codes/source/biomassters.py`).
+- Run the notebook `/codes/notebooks/prepare_dataset.ipynb`.
