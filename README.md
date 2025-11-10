@@ -49,6 +49,9 @@ Before starting the experiments, please make sure to download the dataset and pr
 - Update the data root path in the configuration file (`/codes/configs.json`).
 - Update the data root path in the dataset script (`/codes/source/biomassters.py`).
 - Run the notebook `/codes/notebooks/prepare_dataset.ipynb`.
+Then, please use train_and_test.py script to run the experiments. Before running:
+- Update the WandB project name in the `train_and_test.py` script.
+- Give the correct path for dataset and experiment results in the `train_and_test.py` script.
 
 ## Models
 The models are implemented in `/codes/source/models/` directory. The folder `/codes/source/external/` contains the implementations of the external methods used for comparison. 
